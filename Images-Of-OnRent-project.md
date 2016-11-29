@@ -22,10 +22,10 @@ Now after selecting any particular category you can search the ads in that parti
 
 Now if you want to delete any ad then you can select option which is given in the top right corner and use it to delete ads which are posted from your account.
 
-![delete](https://github.com/AnimeshBote/OnRent/blob/master/Screenshot%20%2830%29.png)
+![Delete](https://github.com/AnimeshBote/OnRent/blob/master/Screenshot%20%2831%29.png)
 
 ***
 
 You can also change the password.
 
-![change pass](https://github.com/AnimeshBote/OnRent/blob/master/Screenshot%20%2830%29.png)
+![chnage pass](https://github.com/AnimeshBote/OnRent/blob/master/Screenshot%20%2833%29.png)
