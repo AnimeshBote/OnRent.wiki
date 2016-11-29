@@ -10,6 +10,8 @@ Welcome to the OnRent wiki!
 This is website source code where you can give your products on rental basis or take someones product on rental basis.It uses html,css,javascript,php,mysql for databases.It is not responsive(not yet).So you have to make it responsive if you want to implement it.
 ***
 
+## Note : Images of the projects are on the next page ->
+***
 
 ## Facilities provided :
 
